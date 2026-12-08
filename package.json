@@ -1,0 +1,7 @@
+{
+  "name": "OpenRGB Bridge Relay",
+  "version": "0.4.0",
+  "description": "UDP to TCP relay for OpenRGB Bridge",
+  "main": "OpenRGBRelay.js",
+  "type": "network"
+}
